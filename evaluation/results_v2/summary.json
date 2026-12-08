@@ -1,0 +1,34 @@
+[
+  {
+    "config": "E2_native",
+    "total": 20,
+    "indexed": 17,
+    "not_indexed": 3,
+    "errors": 0,
+    "hit_at_1_indexed": 1.0,
+    "hit_at_3_indexed": 1.0,
+    "hit_at_5_indexed": 1.0,
+    "rr_at_5_indexed": 1.0,
+    "hit_at_1_all": 0.85,
+    "hit_at_3_all": 0.85,
+    "hit_at_5_all": 0.85,
+    "rr_at_5_all": 0.85,
+    "mean_retrieval_ms": 5.624935294088787
+  },
+  {
+    "config": "E2_ocr",
+    "total": 20,
+    "indexed": 19,
+    "not_indexed": 1,
+    "errors": 0,
+    "hit_at_1_indexed": 1.0,
+    "hit_at_3_indexed": 1.0,
+    "hit_at_5_indexed": 1.0,
+    "rr_at_5_indexed": 1.0,
+    "hit_at_1_all": 0.95,
+    "hit_at_3_all": 0.95,
+    "hit_at_5_all": 0.95,
+    "rr_at_5_all": 0.95,
+    "mean_retrieval_ms": 7.852210526320242
+  }
+]

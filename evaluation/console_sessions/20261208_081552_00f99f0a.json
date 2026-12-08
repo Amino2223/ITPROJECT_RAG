@@ -1,0 +1,21 @@
+{
+  "config": "E2_native",
+  "question": "kiến thức về bảo mật mạng",
+  "top_k": 1,
+  "timing_ms": {
+    "embedding": 884.5876999998836,
+    "retrieval": 41.25069999986408,
+    "generation": 869.999499999949,
+    "total": 10982.579899999791
+  },
+  "hits": [
+    {
+      "text": "TỔNG HỢP KIẾN THỨC VỀ WEB SECURITY\nCẩm nang hệ thống từ nguyên tắc nền tảng, cơ chế giao tiếp bảo mật, phân tích lỗ hổng OWASP Top 10 đến tiêu chuẩn cấu hình và quy trình lập trình an toàn.\n1. Tổng quan về Web Security\n1.1. Khái niệm Web Security & Tầm quan trọng",
+      "source": "Tong_Hop_Kien_Thuc_Web_Security.docx",
+      "page": 1,
+      "distance": 0.28162282705307007
+    }
+  ],
+  "answer": "Tôi không tìm thấy thông tin này trong tài liệu.",
+  "status": "generated_unverified"
+}

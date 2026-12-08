@@ -1,0 +1,202 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "Trình bày ý nghĩa của mô hình bảo mật bộ ba CIA (Confidentiality, Integrity, Availability) và phân tích mối đe dọa tấn công từ chối dịch vụ phân tán (DDoS) tác động trực tiếp đến nguyên lý nào trong mô hình này?",
+    "source_file": "01_Tong_Quan_An_Ninh_Mang_Va_Moi_De_Doa.pdf",
+    "category": "concept_and_impact",
+    "processing_status": "needs_ocr",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q002",
+    "question": "So sánh sự khác biệt cơ bản giữa nhóm Hệ quản trị CSDL quan hệ (như PostgreSQL, MySQL) và nhóm Phi quan hệ NoSQL (như MongoDB, Redis) về mô hình lưu trữ, tính chất và ứng dụng tiêu biểu.",
+    "source_file": "01_Tong_Quan_He_Quan_Tri_CSDL.pdf",
+    "category": "comparison",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q003",
+    "question": "Định nghĩa thuật toán (Algorithm) trong Công nghệ Thông tin và nêu các tính chất cốt lõi mà một thuật toán tốt cần phải đảm bảo khi triển khai trên máy tính.",
+    "source_file": "01_tong_quan_va_do_phuc_tap_thuat_toan.txt",
+    "category": "definition_and_list",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q004",
+    "question": "Trình bày các giai đoạn cơ bản trong quy trình ứng phó sự cố an ninh mạng và giải thích vai trò của bước khoanh vùng, ngăn chặn (Containment) khi phát hiện máy trạm bị nhiễm mã độc.",
+    "source_file": "02_Quy_Trinh_Ung_Pho_Su_Co_Va_Phong_Thu.pdf",
+    "category": "process_and_explanation",
+    "processing_status": "needs_ocr",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q005",
+    "question": "Trong cấu trúc bảng dữ liệu mẫu ORDERS, hãy giải thích vai trò của các ràng buộc (PRIMARY KEY, FOREIGN KEY, CHECK (>= 0)) và việc đánh chỉ mục (INDEX) đối với tính toàn vẹn dữ liệu và tốc độ truy vấn.",
+    "source_file": "02_Thiet_Ke_Bang_Va_Toi_Optim_Truy_Van.pdf",
+    "category": "concept_and_functions",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q006",
+    "question": "Phân tích đặc điểm, độ phức tạp thời gian trung bình của nhóm thuật toán sắp xếp cơ bản (Bubble Sort, Selection Sort, Insertion Sort) và cho biết chúng phù hợp với những trường hợp dữ liệu nào.",
+    "source_file": "02_thuat_toan_sap_xep_va_tim_kiem.txt",
+    "category": "comparison_and_analysis",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q007",
+    "question": "Trình bày khái niệm đồ thị (đỉnh, cạnh) và phân biệt cơ chế hoạt động của hai thuật toán duyệt đồ thị cơ bản là Tìm kiếm theo chiều rộng (BFS) và Tìm kiếm theo chiều sâu (DFS).",
+    "source_file": "03_thuat_toan_do_thi_va_ung_dung.txt",
+    "category": "concept_and_comparison",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q008",
+    "question": "Trình bày nguyên tắc hoạt động của Thuật toán Tham lam (Greedy Algorithm) và Quy hoạch động (Dynamic Programming) trong việc giải quyết các bài toán tối ưu hóa tổ hợp.",
+    "source_file": "04_quy_hoach_dong_va_thuat_toan_tham_lam.txt",
+    "category": "comparison",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q009",
+    "question": "Cloud SaaS (Software as a Service) là gì? Hãy nêu 3 ví dụ tiêu biểu về SaaS và giải thích vai trò của thỏa thuận mức dịch vụ SLA (Service Level Agreement) trong điện toán đám mây.",
+    "source_file": "Bộ câu hỏi thi giữa kì.docx",
+    "category": "definition_examples_and_role",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q010",
+    "question": "Trình bày cấu trúc câu (khẳng định, phủ định, nghi vấn) và các cách dùng chính của thì Hiện tại đơn (Simple Present) trong tiếng Anh.",
+    "source_file": "cautructhi.txt",
+    "category": "list_and_explanation",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q011",
+    "question": "Trong mô hình dữ liệu quan hệ (Relational Model), hãy giải thích khái niệm miền giá trị (Domain), tính nguyên tố (atomic) của giá trị thuộc tính và ý nghĩa của giá trị đặc biệt null.",
+    "source_file": "ch2_Intro_RM.ppt",
+    "category": "concepts",
+    "processing_status": "unsupported_ppt",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q012",
+    "question": "Trình bày công thức tính diện tích hình phẳng giới hạn bởi hai đường cong y = f(x) và y = g(x) trên đoạn [a, b] theo phương pháp chia dải đứng (vertical strips) và phương pháp chia dải ngang (horizontal strips).",
+    "source_file": "chapter 6- Summary.pdf",
+    "category": "formula_and_methods",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q013",
+    "question": "Khái niệm dữ liệu (Data) là gì? Hãy phân biệt dữ liệu có cấu trúc và dữ liệu không có cấu trúc kèm ví dụ minh họa.",
+    "source_file": "Chuong 1 - Gioi Thieu.pdf",
+    "category": "definition_and_comparison",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q014",
+    "question": "Mô hình dữ liệu quan hệ do E.F. Codd đề xuất năm 1970 bao gồm ba thành phần cốt lõi nào? Hãy mô tả ngắn gọn từng thành phần.",
+    "source_file": "Chuong 2 - Mo Hinh Du Lieu Quan He.pdf",
+    "category": "list_and_explanation",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q015",
+    "question": "Liệt kê 5 phép toán cơ bản của Đại số quan hệ (Relational Algebra) và trình bày định nghĩa cùng điều kiện thực hiện của Phép chọn.",
+    "source_file": "Chuong 3 - Dai So Quan He.pdf",
+    "category": "list_and_definition",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q016",
+    "question": "Trình bày khái niệm áp suất thủy tĩnh và nêu các tính chất cơ bản của áp suất trong lòng chất lỏng đứng yên theo độ sâu và phương tác dụng.",
+    "source_file": "Công-Lực thủy tĩnh-trọng tâm- SV.pdf",
+    "category": "concept_and_properties",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q017",
+    "question": "Trình bày mục tiêu chính, các công cụ nhận dạng ký tự quang học (Tesseract OCR, EasyOCR) và những giới hạn phạm vi (Limitations) của đồ án nhận diện biển số xe trong báo cáo.",
+    "source_file": "DIPR n.docx",
+    "category": "project_summary_and_limitations",
+    "processing_status": "text_available_verify_content",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q018",
+    "question": "RAG (Retrieval-Augmented Generation) là gì? Trình bày quy trình xử lý và lưu trữ tài liệu ở Giai đoạn 1 (Document -> Chunking -> Embedding -> Vector Database) cùng các yếu tố ảnh hưởng đến chất lượng hệ thống RAG.",
+    "source_file": "sample.pdf",
+    "category": "definition_pipeline_and_factors",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q019",
+    "question": "Khái niệm Web Security (Bảo mật ứng dụng Web) là gì và vì sao việc bảo vệ ứng dụng web, Web APIs cùng hạ tầng liên quan lại có tầm quan trọng đặc biệt trong kỷ nguyên chuyển đổi số?",
+    "source_file": "Tong_Hop_Kien_Thuc_Web_Security.docx",
+    "category": "definition_and_importance",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  },
+  {
+    "question_id": "Q020",
+    "question": "Trình bày 3 nhóm mẫu thiết kế phần mềm (Creational, Structural, Behavioral) và liệt kê các mẫu thiết kế tiêu biểu thuộc từng nhóm theo tài liệu.",
+    "source_file": "Tổng hợp Mẫu thiết kế phần mềm.docx",
+    "category": "classification_and_examples",
+    "processing_status": "text_available",
+    "answerable": null,
+    "relevant_passages": [],
+    "expected_answer": ""
+  }
+]

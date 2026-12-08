@@ -1,0 +1,14 @@
+TỔNG QUAN VỀ THUẬT TOÁN VÀ ĐỘ PHỨC TẠP TÍNH TOÁN TRONG CÔNG NGHỆ THÔNG TIN
+
+Trong ngành Công nghệ Thông tin, thuật toán (Algorithm) đóng vai trò là nền tảng cốt lõi của mọi hệ thống phần mềm và ứng dụng. Về mặt định nghĩa, thuật toán là một tập hợp hữu hạn các chỉ thị hoặc quy tắc được xác định rõ ràng, nhằm giải quyết một bài toán cụ thể hoặc thực hiện một tác vụ tính toán từ dữ liệu đầu vào (Input) để tạo ra kết quả đầu ra (Output) mong muốn. Một thuật toán tốt không chỉ đòi hỏi tính chính xác tuyệt đối mà còn phải đảm bảo tính hữu hạn, tính xác định và tính hiệu quả khi triển khai trên máy tính.
+
+Để đánh giá mức độ hiệu quả của một thuật toán, các kỹ sư phần mềm và nhà khoa học máy tính sử dụng khái niệm Độ phức tạp thuật toán (Algorithm Complexity), bao gồm độ phức tạp thời gian (Time Complexity) và độ phức tạp không gian (Space Complexity). Độ phức tạp thời gian đo lường số lượng phép toán cơ bản mà thuật toán thực hiện dựa trên kích thước dữ liệu đầu vào n, trong khi độ phức tạp không gian đánh giá lượng bộ nhớ RAM cần thiết để thuật toán vận hành.
+
+Ký hiệu Big-O (O lớn) là công cụ tiêu chuẩn để biểu diễn độ phức tạp trong trường hợp xấu nhất (Worst-case scenario), giúp lập trình viên dự đoán khả năng mở rộng của hệ thống khi dữ liệu tăng trưởng. Các cấp độ phổ biến bao gồm:
+- O(1) - Độ phức tạp hằng số: Thời gian thực thi không phụ thuộc vào kích thước dữ liệu, ví dụ như truy xuất phần tử qua chỉ mục trong mảng hoặc tìm kiếm trong bảng băm (Hash Table).
+- O(log n) - Độ phức tạp logarit: Thường gặp ở các thuật toán chia để trị như Tìm kiếm nhị phân (Binary Search), giúp giảm không gian tìm kiếm đi một nửa sau mỗi bước lặp.
+- O(n) - Độ phức tạp tuyến tính: Thời gian chạy tỷ lệ thuận với số lượng phần tử đầu vào, chẳng hạn như duyệt tuần tự một danh sách liên kết.
+- O(n log n) - Độ phức tạp tuyến tính logarit: Đặc trưng của các thuật toán sắp xếp hiệu quả như Merge Sort hay Quick Sort.
+- O(n^2) - Độ phức tạp bậc hai: Thường xuất hiện khi sử dụng hai vòng lặp lồng nhau, điển hình là Bubble Sort hoặc Selection Sort, dễ gây nghẽn cổ chai khi xử lý dữ liệu lớn.
+
+Việc nắm vững tư duy thuật toán và phân tích độ phức tạp giúp lập trình viên tối ưu hóa hiệu năng ứng dụng, tiết kiệm chi phí hạ tầng máy chủ và xây dựng những hệ thống có khả năng chịu tải cao. Trong kỷ nguyên dữ liệu lớn (Big Data) và trí tuệ nhân tạo, sự khác biệt giữa một thuật toán O(n log n) và O(n^2) có thể quyết định sự thành bại của cả một sản phẩm công nghệ.

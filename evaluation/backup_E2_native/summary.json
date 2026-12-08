@@ -1,0 +1,18 @@
+[
+  {
+    "config": "E2_native",
+    "total": 20,
+    "indexed": 17,
+    "not_indexed": 3,
+    "errors": 0,
+    "hit_at_1_indexed": 1.0,
+    "hit_at_3_indexed": 1.0,
+    "hit_at_5_indexed": 1.0,
+    "rr_at_5_indexed": 1.0,
+    "hit_at_1_all": 0.85,
+    "hit_at_3_all": 0.85,
+    "hit_at_5_all": 0.85,
+    "rr_at_5_all": 0.85,
+    "mean_retrieval_ms": 6.3382294117673155
+  }
+]

@@ -1,0 +1,9 @@
+THUẬT TOÁN ĐỒ THỊ VÀ ỨNG DỤNG TRONG THẾ GIỚI THỰC
+
+Lý thuyết đồ thị (Graph Theory) và các thuật toán trên đồ thị là một trong những mảng kiến thức quan trọng nhất của khoa học máy tính, cho phép mô hình hóa các mối quan hệ phức tạp giữa các đối tượng trong thế giới thực. Một đồ thị bao gồm tập hợp các đỉnh (Vertices) đại diện cho các thực thể và các cạnh (Edges) biểu diễn sự kết nối giữa chúng, có thể có hướng hoặc vô hướng, có trọng số hoặc không có trọng số.
+
+Hai thuật toán duyệt đồ thị cơ bản nhất là Tìm kiếm theo chiều rộng (BFS - Breadth-First Search) và Tìm kiếm theo chiều sâu (DFS - Depth-First Search). BFS sử dụng cấu trúc hàng đợi (Queue) để khám phá đồ thị theo từng lớp, cực kỳ hữu ích trong việc tìm đường đi ngắn nhất trên đồ thị không trọng số hoặc tìm kiếm bạn bè chung trên mạng xã hội. Ngược lại, DFS sử dụng ngăn xếp (Stack) hoặc đệ quy để đi sâu nhất có thể theo từng nhánh trước khi quay lui, thường được ứng dụng để phát hiện chu trình, giải mê cung hoặc sắp xếp tô-pô (Topological Sort) trong quản lý phụ thuộc gói phần mềm.
+
+Khi bài toán mở rộng sang đồ thị có trọng số, bài toán tìm đường đi ngắn nhất (Shortest Path) trở thành tâm điểm. Thuật toán Dijkstra là giải pháp kinh điển để tìm đường đi ngắn nhất từ một đỉnh nguồn đến tất cả các đỉnh khác với điều kiện trọng số không âm. Trong khi đó, thuật toán A* (A-Star) cải tiến Dijkstra bằng cách sử dụng hàm đánh giá Heuristic để định hướng tìm kiếm, trở thành tiêu chuẩn vàng trong phát triển trò chơi điện tử (Game AI) và hệ thống dẫn đường GPS như Google Maps.
+
+Ngoài ra, các thuật toán tìm cây khung nhỏ nhất (Minimum Spanning Tree) như Prim và Kruskal giúp tối ưu hóa chi phí thiết kế mạng lưới viễn thông, đường dây điện và hệ thống giao thông. Trong lĩnh vực mạng máy tính, các giao thức định tuyến (Routing Protocols) liên tục chạy thuật toán đồ thị để điều hướng gói tin qua mạng Internet một cách nhanh nhất và tránh tắc nghẽn.

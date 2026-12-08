@@ -1,0 +1,33 @@
+{
+  "config": "E2_ocr",
+  "question": "các mẫu thiết kế phần mềm gồm có các loại nào? khái niệm là gì?",
+  "top_k": 3,
+  "timing_ms": {
+    "embedding": 2613.5057000001325,
+    "retrieval": 6.8709999995917315,
+    "generation": 964.8904000000584,
+    "total": 3605.0372999998217
+  },
+  "hits": [
+    {
+      "text": "CREATIONAL PATTERNS:\nFactory Method\nAbstract Factory\nBuilder\nSingleton\nSTRUCTURAL PATTERNS:\nAdapter\nComposite\nDecorator\nBridge\nFaçade\nBEHAVIORAL PATTERNS\nIterator\nObserver (Publisher –Subscriber / Broadcast – Receiver)\nStrategy\nState\nTemplate Method\nVisitor\nMẫu thiết kế: \nFactory Method\nMục đích sử dụng:\nDùng để tạo MỘT đối tượng thuộc một họ các đối tượng\nKhông quan tâm chi tiết đến quá trình tạo ra đối tượng\nKhông quan tâm cụ thể loại đối tượng nào được tạo ra\nNhững trường hợp áp dụng mẫu:",
+      "source": "Tổng hợp Mẫu thiết kế phần mềm.docx",
+      "page": 1,
+      "distance": 0.22883015871047974
+    },
+    {
+      "text": "Những trường hợp áp dụng mẫu:\nĐơn giản hóa quá trình tạo đối tượng ở phía client\nMong muốn tạo ra một đối tượng mà chi tiết quá trình tạo ra nó có thể rắc rối và phức tạp\nViệc sử dụng đối tượng được tạo không cần phân biệt giữa các loại đối tượng cùng họ\nCấu trúc mẫu chuẩn:\nClient:\nC c = new C1();\nP p = c.FM();\n//Sử dụng p…\nCác biến thể (nếu có):\nCây Creator suy biến thành 1 lớp duy nhất.\nFactoryMethod có thêm 1 đối số để quy định loại đối tượng cụ thể sẽ được tạo ra",
+      "source": "Tổng hợp Mẫu thiết kế phần mềm.docx",
+      "page": 1,
+      "distance": 0.3128483295440674
+    },
+    {
+      "text": "Bên trong FM() thường có câu lệnh switch…case để quyết định xem đối tượng cụ thể nào sẽ được tạo\nC c = new C();\nP p = c.FM(1);\n//Sử dụng p…\nGiống biến thể 1 nhưng FM() được chuyển thành phương thức tĩnh và đặt ngay vào bên trong lớp Product() không còn cây Creator nữa!\nP p = P.FM(1);\n//Sử dụng p…\nNhững dấu hiệu nhận biết mẫu:\nA\nB\nC\nNhững lưu ý khác (nếu có):\nA\nB\nC\nƯu điểm:\nA\nHạn chế:\nA",
+      "source": "Tổng hợp Mẫu thiết kế phần mềm.docx",
+      "page": 1,
+      "distance": 0.3158150315284729
+    }
+  ],
+  "answer": "Dựa trên tài liệu được cung cấp, các mẫu thiết kế phần mềm gồm có các loại sau:\n\n*   **Creational Patterns** (Tổng hợp Mẫu thiết kế phần mềm.docx | Trang 1)\n*   **Structural Patterns** (Tổng hợp Mẫu thiết kế phần mềm.docx | Trang 1)\n*   **Behavioral Patterns** (Tổng hợp Mẫu thiết kế phần mềm.docx | Trang 1)\n\nVề phần khái niệm, tài liệu cung cấp thông tin về mục đích sử dụng của mẫu thiết kế **Factory Method** như sau:\n*   Dùng để tạo một đối tượng thuộc một họ các đối tượng.\n*   Không quan tâm chi tiết đến quá trình tạo ra đối tượng.\n*   Không quan tâm cụ thể loại đối tượng nào được tạo ra.\n*(Nguồn: Tổng hợp Mẫu thiết kế phần mềm.docx | Trang 1)*\n\nTài liệu không cung cấp khái niệm chung cho toàn bộ các mẫu thiết kế phần mềm.",
+  "status": "generated_unverified"
+}

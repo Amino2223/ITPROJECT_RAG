@@ -1,0 +1,158 @@
+[
+  {
+    "source": "01_Tong_Quan_An_Ninh_Mang_Va_Moi_De_Doa.pdf",
+    "status": "EMPTY",
+    "chunks": 0,
+    "pages": 1,
+    "empty_pages": 1,
+    "ocr_pages": 0
+  },
+  {
+    "source": "01_Tong_Quan_He_Quan_Tri_CSDL.pdf",
+    "status": "OK",
+    "chunks": 3,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "01_tong_quan_va_do_phuc_tap_thuat_toan.txt",
+    "status": "OK",
+    "chunks": 8,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "02_Quy_Trinh_Ung_Pho_Su_Co_Va_Phong_Thu.pdf",
+    "status": "EMPTY",
+    "chunks": 0,
+    "pages": 1,
+    "empty_pages": 1,
+    "ocr_pages": 0
+  },
+  {
+    "source": "02_Thiet_Ke_Bang_Va_Toi_Uu_Truy_Van.pdf",
+    "status": "OK",
+    "chunks": 3,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "02_thuat_toan_sap_xep_va_tim_kiem.txt",
+    "status": "OK",
+    "chunks": 7,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "03_thuat_toan_do_thi_va_ung_dung.txt",
+    "status": "OK",
+    "chunks": 5,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "04_quy_hoach_dong_va_thuat_toan_tham_lam.txt",
+    "status": "OK",
+    "chunks": 7,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Bộ câu hỏi thi giữa kì.docx",
+    "status": "OK",
+    "chunks": 32,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "cautructhi.txt",
+    "status": "OK",
+    "chunks": 18,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "ch2_Intro_RM.ppt",
+    "status": "UNSUPPORTED"
+  },
+  {
+    "source": "chapter 6-  Summary.pdf",
+    "status": "OK",
+    "chunks": 22,
+    "pages": 10,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Chuong 1 - Gioi Thieu.pdf",
+    "status": "OK",
+    "chunks": 61,
+    "pages": 51,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Chuong 2 - Mo Hinh Du Lieu Quan He.pdf",
+    "status": "OK",
+    "chunks": 38,
+    "pages": 35,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Chuong 3 - Dai So Quan He.pdf",
+    "status": "OK",
+    "chunks": 39,
+    "pages": 39,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Công-Lực thủy tĩnh-trọng tâm- SV.pdf",
+    "status": "OK",
+    "chunks": 19,
+    "pages": 19,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "DIPR n.docx",
+    "status": "OK",
+    "chunks": 66,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "sample.pdf",
+    "status": "OK",
+    "chunks": 50,
+    "pages": 11,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Tong_Hop_Kien_Thuc_Web_Security.docx",
+    "status": "OK",
+    "chunks": 33,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  },
+  {
+    "source": "Tổng hợp Mẫu thiết kế phần mềm.docx",
+    "status": "OK",
+    "chunks": 3,
+    "pages": 1,
+    "empty_pages": 0,
+    "ocr_pages": 0
+  }
+]

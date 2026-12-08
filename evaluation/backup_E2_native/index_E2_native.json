@@ -1,0 +1,24 @@
+{
+  "collection": "rag_e2_native_d7e9b610bfcbbef5",
+  "chunks": 414,
+  "model": "gemini-embedding-001",
+  "sources": [
+    "01_Tong_Quan_He_Quan_Tri_CSDL.pdf",
+    "01_tong_quan_va_do_phuc_tap_thuat_toan.txt",
+    "02_Thiet_Ke_Bang_Va_Toi_Uu_Truy_Van.pdf",
+    "02_thuat_toan_sap_xep_va_tim_kiem.txt",
+    "03_thuat_toan_do_thi_va_ung_dung.txt",
+    "04_quy_hoach_dong_va_thuat_toan_tham_lam.txt",
+    "Bộ câu hỏi thi giữa kì.docx",
+    "Chuong 1 - Gioi Thieu.pdf",
+    "Chuong 2 - Mo Hinh Du Lieu Quan He.pdf",
+    "Chuong 3 - Dai So Quan He.pdf",
+    "Công-Lực thủy tĩnh-trọng tâm- SV.pdf",
+    "DIPR n.docx",
+    "Tong_Hop_Kien_Thuc_Web_Security.docx",
+    "Tổng hợp Mẫu thiết kế phần mềm.docx",
+    "cautructhi.txt",
+    "chapter 6-  Summary.pdf",
+    "sample.pdf"
+  ]
+}
